@@ -1149,6 +1149,9 @@
 				if (!isBrowser) {
 					window.resizeTo(932, 670);
 				}
+				if (typeof SelectModal === "function") {
+					SelectModal(0);
+				}
 			});
 		</script>
 	</body>
