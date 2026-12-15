@@ -1148,11 +1148,8 @@
 				if (!isBrowser) {
 					window.resizeTo(932, 670);
 				}
-				if (typeof SelectModal === "function") {
-					SelectModal(0);
-				}
-				if (typeof SetBlock === "function" && typeof $ === "function") {
-					SetBlock($("dSurface"), $("iSurfaceBackground"));
+				if (typeof InitGame === "function") {
+					InitGame();
 				}
 			});
 		</script>
