@@ -1143,14 +1143,16 @@
 		<script src="js/CZombie.js"></script>
 		<script src="js/IZombie.js"></script>
 		<script>
-			document.addEventListener("DOMContentLoaded", (event) => {
-				// we can move only if we are not in a browser's tab
+			window.addEventListener("load", () => {
 				isBrowser = matchMedia("(display-mode: browser)").matches;
 				if (!isBrowser) {
 					window.resizeTo(932, 670);
 				}
 				if (typeof SelectModal === "function") {
 					SelectModal(0);
+				}
+				if (typeof SetBlock === "function" && typeof $ === "function") {
+					SetBlock($("dSurface"), $("iSurfaceBackground"));
 				}
 			});
 		</script>
